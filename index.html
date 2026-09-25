@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VuurwerkAR — Vuurwerk in Augmented Reality</title>
+  <meta name="description" content="Ontsnap het vuurwerkverbod. Steek het hele jaar door realistisch AR-vuurwerk af, veilig en legaal, gewoon met je telefoon." />
+  <link rel="icon" href="assets/icon-512.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="dist/output.css" />
+</head>
+<body class="bg-vuurwerk-navy text-slate-100 font-display antialiased">
+
+  <!-- Nav -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-vuurwerk-navy/80 backdrop-blur border-b border-white/5">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+      <a href="#" class="flex items-center gap-3">
+        <img src="assets/icon-512.png" alt="VuurwerkAR logo" class="w-9 h-9 rounded-xl" />
+        <span class="font-bold text-lg tracking-tight">VuurwerkAR</span>
+      </a>
+      <a href="#binnenkort" class="text-sm font-semibold px-4 py-2 rounded-full bg-vuurwerk-gold text-vuurwerk-navy hover:bg-vuurwerk-gold-light transition-colors">
+        Binnenkort beschikbaar
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden pt-36 pb-24 px-6">
+    <div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_50%_-10%,rgba(245,185,66,0.18),transparent_60%)]"></div>
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="uppercase tracking-[0.2em] text-vuurwerk-gold text-sm font-semibold mb-4">Augmented Reality Vuurwerk</p>
+      <h1 class="text-4xl sm:text-6xl font-extrabold leading-tight mb-6">
+        Ontsnap het<br class="hidden sm:block" />
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-vuurwerk-gold to-vuurwerk-ember">vuurwerkverbod</span>
+      </h1>
+      <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto mb-10">
+        Steek het hele jaar door verbluffend echt vuurwerk af — met je eigen telefoon,
+        veilig, geluidsarm voor de buren en zonder vergunning. Richt je camera op de vloer,
+        tik, en zie het de lucht in schieten. Vier je verjaardag, oud &amp; nieuw of gewoon
+        een dinsdagavond met een eigen vuurwerkshow.
+      </p>
+      <div id="binnenkort" class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <span class="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-white/15 text-slate-300 text-sm">
+          🚧 Binnenkort in de App Store
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots -->
+  <section class="px-6 pb-24">
+    <div class="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-2 gap-6 place-items-center">
+      <img src="assets/screenshot-1.png" alt="Schermafbeelding van AR-vuurwerk show" class="rounded-3xl shadow-2xl shadow-black/40 border border-white/10 w-full max-w-[260px]" />
+      <img src="assets/screenshot-2.png" alt="Schermafbeelding van vuurwerk catalogus" class="rounded-3xl shadow-2xl shadow-black/40 border border-white/10 w-full max-w-[260px]" />
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="px-6 py-24 bg-vuurwerk-navy-light">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">Vier vuurpijlen, altijd gratis</h2>
+      <p class="text-slate-300 text-center max-w-2xl mx-auto mb-14">
+        Classic, Standard, Big en Enormous — vier vuurpijlen met oplopende impact zijn volledig
+        gratis, voor altijd. Geen abonnement, geen advertenties.
+      </p>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-20">
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-5 text-center">
+          <div class="text-2xl mb-2">🎆</div>
+          <div class="font-semibold text-sm">Classic</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-5 text-center">
+          <div class="text-2xl mb-2">🎇</div>
+          <div class="font-semibold text-sm">Standard</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-5 text-center">
+          <div class="text-2xl mb-2">✨</div>
+          <div class="font-semibold text-sm">Big</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-5 text-center">
+          <div class="text-2xl mb-2">💥</div>
+          <div class="font-semibold text-sm">Enormous</div>
+        </div>
+      </div>
+
+      <div class="rounded-3xl bg-gradient-to-br from-vuurwerk-gold/15 to-transparent border border-vuurwerk-gold/30 p-8 sm:p-10">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-vuurwerk-gold">Eenmalige aankoop</span>
+        </div>
+        <h3 class="text-2xl font-bold mb-3">Unlock All — ontgrendel de rest, voor altijd</h3>
+        <p class="text-slate-300 mb-6 max-w-2xl">
+          Eén aankoop, geen abonnement, ontgrendelt permanent alle extra's:
+        </p>
+        <ul class="grid sm:grid-cols-3 gap-4">
+          <li class="rounded-xl bg-black/20 p-4">
+            <div class="text-xl mb-1">🧨</div>
+            <div class="font-semibold text-sm">Voetzoekers</div>
+            <div class="text-xs text-slate-400">los &amp; per pak</div>
+          </li>
+          <li class="rounded-xl bg-black/20 p-4">
+            <div class="text-xl mb-1">🎋</div>
+            <div class="font-semibold text-sm">Romeinse kaars</div>
+          </li>
+          <li class="rounded-xl bg-black/20 p-4">
+            <div class="text-xl mb-1">🌟</div>
+            <div class="font-semibold text-sm">Sterretjes</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="px-6 py-24">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold text-center mb-14">Zo werkt het</h2>
+      <div class="grid sm:grid-cols-3 gap-8 text-center">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-vuurwerk-gold text-vuurwerk-navy font-bold text-xl flex items-center justify-center mx-auto mb-4">1</div>
+          <h3 class="font-semibold mb-2">Richt je camera</h3>
+          <p class="text-slate-300 text-sm">Beweeg je telefoon rustig tot de vloer of grond herkend wordt.</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-vuurwerk-gold text-vuurwerk-navy font-bold text-xl flex items-center justify-center mx-auto mb-4">2</div>
+          <h3 class="font-semibold mb-2">Kies je vuurwerk</h3>
+          <p class="text-slate-300 text-sm">Tik op de plek waar je hem wil plaatsen, uit de catalogus.</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-vuurwerk-gold text-vuurwerk-navy font-bold text-xl flex items-center justify-center mx-auto mb-4">3</div>
+          <h3 class="font-semibold mb-2">Geniet van de show</h3>
+          <p class="text-slate-300 text-sm">Volledig 3D, rondom je heen, direct in je eigen omgeving.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="px-6 py-12 border-t border-white/5">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-400">
+      <div class="flex items-center gap-2">
+        <img src="assets/icon-512.png" alt="" class="w-6 h-6 rounded-md" />
+        <span>&copy; 2026 Gijs Nijholt. Alle rechten voorbehouden.</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="privacy/" class="hover:text-vuurwerk-gold transition-colors">Privacy</a>
+        <!-- TODO: replace with the real support page/URL before submitting to App Store Connect -->
+        <a href="mailto:gijs.nijholt@gmail.com" class="hover:text-vuurwerk-gold transition-colors">Support</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

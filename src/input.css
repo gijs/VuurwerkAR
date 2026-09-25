@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-vuurwerk-navy: #0b1220;
+  --color-vuurwerk-navy-light: #131e33;
+  --color-vuurwerk-gold: #f5b942;
+  --color-vuurwerk-gold-light: #ffd876;
+  --color-vuurwerk-ember: #ff6b4a;
+  --font-display: "Poppins", "system-ui", "sans-serif";
+}
